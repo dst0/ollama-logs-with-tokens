@@ -1,5 +1,9 @@
 version: "2"
 linters:
+  exclusions:
+    paths:
+      - node_modules
+      - '.*/node_modules/.*'
   enable:
     - asasalint
     - bidichk
